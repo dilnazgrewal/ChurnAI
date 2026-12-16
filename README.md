@@ -41,7 +41,7 @@ An end-to-end Machine Learning project that predicts whether a telecom customer 
 - imbalanced-learn (SMOTE / SMOTEENN for class imbalance handling)
 
 ### AI Integration
-- Groq API (Llama 3.1) — generates a personalized, business-specific retention strategy per prediction
+- Groq API (openai/gpt-oss-20b) — generates a personalized, business-specific retention strategy per prediction
 
 ### Data Processing
 - Pandas
